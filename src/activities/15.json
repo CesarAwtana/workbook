@@ -1,0 +1,116 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "15",
+  "chapter": 15,
+  "part": 5,
+  "route": "/ej/15",
+  "title": {
+    "es": "Tu próxima reinvención",
+    "en": "Your next reinvention"
+  },
+  "recordName": {
+    "es": "Hipótesis de reinvención",
+    "en": "Reinvention hypothesis"
+  },
+  "context": {
+    "es": "La empresa que todavía no existe se construye en ciclos: cada aprendizaje abre la siguiente pregunta.",
+    "en": "The company that doesn't exist yet is built in cycles: each learning opens the next question."
+  },
+  "intro": {
+    "es": "Registras la hipótesis de cómo podría cambiar tu empresa, las señales que la sostienen y las iniciativas que abre.",
+    "en": "You record the hypothesis of how your company could change, the signals behind it and the initiatives it opens."
+  },
+  "fields": [
+    {
+      "id": "hypothesis",
+      "type": "long_text",
+      "label": {
+        "es": "Hipótesis de reinvención",
+        "en": "Reinvention hypothesis"
+      },
+      "required": true
+    },
+    {
+      "id": "signals",
+      "type": "long_text",
+      "label": {
+        "es": "Señales que la sostienen",
+        "en": "Signals supporting it"
+      },
+      "required": true
+    },
+    {
+      "id": "stop_doing",
+      "type": "long_text",
+      "label": {
+        "es": "Qué dejaríamos de hacer",
+        "en": "What we would stop doing"
+      }
+    },
+    {
+      "id": "initiatives",
+      "type": "table",
+      "label": {
+        "es": "Nuevas iniciativas que abre",
+        "en": "New initiatives it opens"
+      },
+      "columns": [
+        {
+          "id": "name",
+          "type": "short_text",
+          "label": {
+            "es": "Iniciativa",
+            "en": "Initiative"
+          }
+        },
+        {
+          "id": "owner",
+          "type": "person",
+          "label": {
+            "es": "Responsable",
+            "en": "Owner"
+          }
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "create",
+        "label": {
+          "es": "Crear nuevas iniciativas",
+          "en": "Create new initiatives"
+        }
+      },
+      {
+        "value": "observe",
+        "label": {
+          "es": "Seguir observando",
+          "en": "Keep watching"
+        }
+      },
+      {
+        "value": "drop",
+        "label": {
+          "es": "Descartar",
+          "en": "Drop"
+        }
+      }
+    ]
+  },
+  "parents": [],
+  "nextSteps": [
+    {
+      "activity": "01",
+      "label": {
+        "es": "Registrar una nueva iniciativa",
+        "en": "Record a new initiative"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta se pregunta si podría vender cotizaciones instantáneas como servicio a sus distribuidores.",
+    "en": "Grupo Delta wonders whether it could sell instant quoting as a service to its distributors."
+  }
+}

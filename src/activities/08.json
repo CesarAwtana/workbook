@@ -1,0 +1,138 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "08",
+  "chapter": 8,
+  "part": 3,
+  "route": "/ej/08",
+  "title": {
+    "es": "Revisa si tu solución está completa",
+    "en": "Check whether your solution is complete"
+  },
+  "recordName": {
+    "es": "Revisión de solución",
+    "en": "Solution review"
+  },
+  "context": {
+    "es": "La tecnología es una parte; la solución incluye proceso, personas, datos y supervisión.",
+    "en": "Technology is one part; the solution includes process, people, data and oversight."
+  },
+  "intro": {
+    "es": "Registras qué tan resuelta está cada pieza de la solución y qué falta antes de probarla.",
+    "en": "You record how well each piece of the solution is resolved and what's missing before testing it."
+  },
+  "fields": [
+    {
+      "id": "technology",
+      "type": "amb",
+      "label": {
+        "es": "Tecnología",
+        "en": "Technology"
+      },
+      "required": true
+    },
+    {
+      "id": "process",
+      "type": "amb",
+      "label": {
+        "es": "Proceso rediseñado",
+        "en": "Redesigned process"
+      },
+      "required": true
+    },
+    {
+      "id": "people",
+      "type": "amb",
+      "label": {
+        "es": "Personas y roles",
+        "en": "People and roles"
+      },
+      "required": true
+    },
+    {
+      "id": "data",
+      "type": "amb",
+      "label": {
+        "es": "Datos",
+        "en": "Data"
+      },
+      "required": true
+    },
+    {
+      "id": "oversight",
+      "type": "amb",
+      "label": {
+        "es": "Supervisión humana",
+        "en": "Human oversight"
+      },
+      "required": true
+    },
+    {
+      "id": "training",
+      "type": "amb",
+      "label": {
+        "es": "Capacitación y adopción",
+        "en": "Training and adoption"
+      },
+      "required": true
+    },
+    {
+      "id": "measurement",
+      "type": "amb",
+      "label": {
+        "es": "Medición",
+        "en": "Measurement"
+      },
+      "required": true
+    },
+    {
+      "id": "gaps",
+      "type": "long_text",
+      "label": {
+        "es": "Qué falta y quién lo resuelve",
+        "en": "What's missing and who solves it"
+      },
+      "required": true
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "ready",
+        "label": {
+          "es": "Lista para probar",
+          "en": "Ready to test"
+        }
+      },
+      {
+        "value": "complete_gaps",
+        "label": {
+          "es": "Completar lo que falta",
+          "en": "Fill the gaps"
+        }
+      },
+      {
+        "value": "redesign",
+        "label": {
+          "es": "Rediseñar",
+          "en": "Redesign"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "07"
+  ],
+  "nextSteps": [
+    {
+      "activity": "09",
+      "label": {
+        "es": "Evaluar la evidencia",
+        "en": "Evaluate the evidence"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta tiene la tecnología lista (A), pero nadie definió quién revisa las pre-cotizaciones (supervisión: B).",
+    "en": "Grupo Delta has the technology ready (H), but nobody defined who reviews pre-quotes (oversight: L)."
+  }
+}

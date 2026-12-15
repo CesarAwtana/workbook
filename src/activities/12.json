@@ -1,0 +1,126 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "12",
+  "chapter": 12,
+  "part": 4,
+  "route": "/ej/12",
+  "title": {
+    "es": "Registra un aprendizaje para que otros lo usen",
+    "en": "Record a learning so others can use it"
+  },
+  "recordName": {
+    "es": "Aprendizaje",
+    "en": "Learning"
+  },
+  "context": {
+    "es": "Un aprendizaje que no se comparte se vuelve a pagar.",
+    "en": "A learning that isn't shared gets paid for again."
+  },
+  "intro": {
+    "es": "Registras qué aprendiste, con qué evidencia, quién más puede usarlo y en qué punto está.",
+    "en": "You record what you learned, the evidence behind it, who else can use it and where it stands."
+  },
+  "fields": [
+    {
+      "id": "learning",
+      "type": "long_text",
+      "label": {
+        "es": "Qué aprendimos",
+        "en": "What we learned"
+      },
+      "required": true
+    },
+    {
+      "id": "evidence",
+      "type": "long_text",
+      "label": {
+        "es": "Evidencia",
+        "en": "Evidence"
+      },
+      "required": true
+    },
+    {
+      "id": "context",
+      "type": "long_text",
+      "label": {
+        "es": "En qué contexto aplica",
+        "en": "Where it applies"
+      }
+    },
+    {
+      "id": "who_can_use",
+      "type": "short_text",
+      "label": {
+        "es": "Quién más puede usarlo",
+        "en": "Who else can use it"
+      },
+      "required": true
+    },
+    {
+      "id": "stage",
+      "type": "single_choice",
+      "label": {
+        "es": "Estado",
+        "en": "Stage"
+      },
+      "required": true,
+      "options": [
+        {
+          "value": "shared",
+          "label": {
+            "es": "Compartido",
+            "en": "Shared"
+          }
+        },
+        {
+          "value": "adapted",
+          "label": {
+            "es": "Adaptado por otro equipo",
+            "en": "Adapted by another team"
+          }
+        },
+        {
+          "value": "institutionalized",
+          "label": {
+            "es": "Institucionalizado",
+            "en": "Institutionalized"
+          }
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "share",
+        "label": {
+          "es": "Compartir",
+          "en": "Share"
+        }
+      },
+      {
+        "value": "institutionalize",
+        "label": {
+          "es": "Institucionalizar",
+          "en": "Institutionalize"
+        }
+      },
+      {
+        "value": "archive",
+        "label": {
+          "es": "Archivar",
+          "en": "Archive"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "07",
+    "09"
+  ],
+  "nextSteps": [],
+  "example": {
+    "es": "Grupo Delta aprendió que la adopción subió cuando el jefe de ventas usó la herramienta primero, en la reunión semanal.",
+    "en": "Grupo Delta learned adoption rose when the sales manager used the tool first, in the weekly meeting."
+  }
+}

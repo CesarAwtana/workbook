@@ -1,0 +1,170 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "09",
+  "chapter": 9,
+  "part": 3,
+  "route": "/ej/09",
+  "annex": "E",
+  "title": {
+    "es": "Evalúa la evidencia de tu experimento",
+    "en": "Evaluate your experiment's evidence"
+  },
+  "recordName": {
+    "es": "Resultado",
+    "en": "Result"
+  },
+  "context": {
+    "es": "Compara contra el umbral que fijaste antes, no contra lo que esperabas.",
+    "en": "Compare against the threshold you set beforehand, not against what you hoped for."
+  },
+  "intro": {
+    "es": "Registras el resultado medido, lo comparas con el umbral original y separas mejora, costos y consecuencias.",
+    "en": "You record the measured result, compare it with the original threshold and separate improvement, costs and consequences."
+  },
+  "fields": [
+    {
+      "id": "result",
+      "type": "number_unit",
+      "label": {
+        "es": "Resultado medido",
+        "en": "Measured result"
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "misma unidad del umbral",
+        "en": "same unit as the threshold"
+      }
+    },
+    {
+      "id": "met_threshold",
+      "type": "single_choice",
+      "label": {
+        "es": "¿Se alcanzó el umbral?",
+        "en": "Was the threshold met?"
+      },
+      "required": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": {
+            "es": "Sí",
+            "en": "Yes"
+          }
+        },
+        {
+          "value": "partial",
+          "label": {
+            "es": "Parcialmente",
+            "en": "Partially"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "es": "No",
+            "en": "No"
+          }
+        }
+      ]
+    },
+    {
+      "id": "improvement",
+      "type": "long_text",
+      "label": {
+        "es": "Mejora operativa",
+        "en": "Operational improvement"
+      },
+      "help": {
+        "es": "Solo la mejora; los costos van aparte.",
+        "en": "Only the improvement; costs go separately."
+      },
+      "required": true
+    },
+    {
+      "id": "costs",
+      "type": "long_text",
+      "label": {
+        "es": "Costos",
+        "en": "Costs"
+      },
+      "required": true
+    },
+    {
+      "id": "consequences",
+      "type": "long_text",
+      "label": {
+        "es": "Consecuencias no previstas",
+        "en": "Unexpected consequences"
+      }
+    },
+    {
+      "id": "freed_capacity",
+      "type": "long_text",
+      "label": {
+        "es": "Capacidad liberada",
+        "en": "Freed capacity"
+      },
+      "help": {
+        "es": "Capacidad liberada no es ahorro hasta que se decide en qué se usa.",
+        "en": "Freed capacity isn't savings until you decide how it's used."
+      }
+    },
+    {
+      "id": "adoption",
+      "type": "amb",
+      "label": {
+        "es": "Adopción durante la prueba",
+        "en": "Adoption during the test"
+      },
+      "required": true
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "scale",
+        "label": {
+          "es": "Escalar",
+          "en": "Scale"
+        }
+      },
+      {
+        "value": "adjust",
+        "label": {
+          "es": "Ajustar y repetir",
+          "en": "Adjust and repeat"
+        }
+      },
+      {
+        "value": "drop",
+        "label": {
+          "es": "Descartar",
+          "en": "Drop"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "07"
+  ],
+  "nextSteps": [
+    {
+      "activity": "10",
+      "label": {
+        "es": "Escribir la autorización",
+        "en": "Write the authorization"
+      }
+    },
+    {
+      "activity": "12",
+      "label": {
+        "es": "Registrar un aprendizaje",
+        "en": "Record a learning"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta midió 11 horas promedio (umbral: 24). Costo: 40 horas de configuración. Se alcanzó el umbral.",
+    "en": "Grupo Delta measured an 11-hour average (threshold: 24). Cost: 40 setup hours. Threshold met."
+  }
+}

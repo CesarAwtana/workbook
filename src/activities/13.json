@@ -1,0 +1,120 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "13",
+  "chapter": 13,
+  "part": 4,
+  "route": "/ej/13",
+  "title": {
+    "es": "Diseña el plan de transición de un rol",
+    "en": "Design a role's transition plan"
+  },
+  "recordName": {
+    "es": "Plan de transición",
+    "en": "Transition plan"
+  },
+  "context": {
+    "es": "La transición se planifica en 90 días, con apoyo y un indicador de éxito.",
+    "en": "The transition is planned over 90 days, with support and a success indicator."
+  },
+  "intro": {
+    "es": "Registras qué pasa en cada tramo de 30 días, qué apoyo recibe la persona y cómo sabrás que funcionó.",
+    "en": "You record what happens in each 30-day stretch, what support the person gets and how you'll know it worked."
+  },
+  "fields": [
+    {
+      "id": "days_1_30",
+      "type": "long_text",
+      "label": {
+        "es": "Días 1 a 30",
+        "en": "Days 1 to 30"
+      },
+      "required": true
+    },
+    {
+      "id": "days_31_60",
+      "type": "long_text",
+      "label": {
+        "es": "Días 31 a 60",
+        "en": "Days 31 to 60"
+      },
+      "required": true
+    },
+    {
+      "id": "days_61_90",
+      "type": "long_text",
+      "label": {
+        "es": "Días 61 a 90",
+        "en": "Days 61 to 90"
+      },
+      "required": true
+    },
+    {
+      "id": "support",
+      "type": "long_text",
+      "label": {
+        "es": "Apoyo y capacitación",
+        "en": "Support and training"
+      },
+      "required": true
+    },
+    {
+      "id": "success",
+      "type": "short_text",
+      "label": {
+        "es": "Indicador de éxito",
+        "en": "Success indicator"
+      },
+      "required": true
+    },
+    {
+      "id": "owner",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      },
+      "required": true
+    },
+    {
+      "id": "start",
+      "type": "date",
+      "label": {
+        "es": "Fecha de inicio",
+        "en": "Start date"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "approve",
+        "label": {
+          "es": "Aprobar el plan",
+          "en": "Approve the plan"
+        }
+      },
+      {
+        "value": "adjust",
+        "label": {
+          "es": "Ajustar",
+          "en": "Adjust"
+        }
+      },
+      {
+        "value": "postpone",
+        "label": {
+          "es": "Posponer",
+          "en": "Postpone"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "11"
+  ],
+  "nextSteps": [],
+  "example": {
+    "es": "Días 1–30 en Grupo Delta: el analista acompaña la revisión de excepciones dos horas al día.",
+    "en": "Days 1–30 at Grupo Delta: the analyst shadows exception review two hours a day."
+  }
+}

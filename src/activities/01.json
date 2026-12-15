@@ -1,0 +1,200 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "01",
+  "chapter": 1,
+  "part": 1,
+  "route": "/ej/01",
+  "title": {
+    "es": "Clasifica tus iniciativas de IA",
+    "en": "Classify your AI initiatives"
+  },
+  "recordName": {
+    "es": "Iniciativa",
+    "en": "Initiative"
+  },
+  "context": {
+    "es": "Antes de sumar iniciativas, mira cuáles tienes y en qué estado real están.",
+    "en": "Before adding initiatives, look at the ones you have and their real status."
+  },
+  "intro": {
+    "es": "Registras cada iniciativa de IA de tu empresa: qué problema ataca, quién la impulsa, si está implementada y si de verdad se usa.",
+    "en": "You record each AI initiative in your company: the problem it addresses, who drives it, whether it is implemented and whether it is actually used."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "type": "short_text",
+      "label": {
+        "es": "Nombre de la iniciativa",
+        "en": "Initiative name"
+      },
+      "required": true
+    },
+    {
+      "id": "problem",
+      "type": "long_text",
+      "label": {
+        "es": "Problema del negocio que ataca",
+        "en": "Business problem it addresses"
+      },
+      "help": {
+        "es": "Describe el problema, no la herramienta.",
+        "en": "Describe the problem, not the tool."
+      },
+      "required": true
+    },
+    {
+      "id": "area",
+      "type": "short_text",
+      "label": {
+        "es": "Área o proceso",
+        "en": "Area or process"
+      }
+    },
+    {
+      "id": "category",
+      "type": "single_choice",
+      "label": {
+        "es": "Tipo de iniciativa",
+        "en": "Type of initiative"
+      },
+      "required": true,
+      "options": [
+        {
+          "value": "individual",
+          "label": {
+            "es": "Productividad individual",
+            "en": "Individual productivity"
+          }
+        },
+        {
+          "value": "process",
+          "label": {
+            "es": "Mejora de un proceso",
+            "en": "Process improvement"
+          }
+        },
+        {
+          "value": "offer",
+          "label": {
+            "es": "Nuevo producto o servicio",
+            "en": "New product or service"
+          }
+        },
+        {
+          "value": "model",
+          "label": {
+            "es": "Cambio del modelo de negocio",
+            "en": "Business model change"
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "type": "single_choice",
+      "label": {
+        "es": "Estado de implementación",
+        "en": "Implementation status"
+      },
+      "required": true,
+      "options": [
+        {
+          "value": "idea",
+          "label": {
+            "es": "Idea",
+            "en": "Idea"
+          }
+        },
+        {
+          "value": "pilot",
+          "label": {
+            "es": "Piloto",
+            "en": "Pilot"
+          }
+        },
+        {
+          "value": "implemented",
+          "label": {
+            "es": "Implementada",
+            "en": "Implemented"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adoption",
+      "type": "amb",
+      "label": {
+        "es": "Adopción real",
+        "en": "Actual adoption"
+      },
+      "help": {
+        "es": "¿Cuánto se usa de verdad lo implementado? A = alta, M = media, B = baja.",
+        "en": "How much is what was implemented actually used? H = high, M = medium, L = low."
+      },
+      "required": true
+    },
+    {
+      "id": "owner",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "continue",
+        "label": {
+          "es": "Continuar",
+          "en": "Continue"
+        }
+      },
+      {
+        "value": "diagnose",
+        "label": {
+          "es": "Diagnosticar antes de seguir",
+          "en": "Diagnose before continuing"
+        }
+      },
+      {
+        "value": "pause",
+        "label": {
+          "es": "Pausar",
+          "en": "Pause"
+        }
+      },
+      {
+        "value": "drop",
+        "label": {
+          "es": "Descartar",
+          "en": "Drop"
+        }
+      }
+    ]
+  },
+  "parents": [],
+  "nextSteps": [
+    {
+      "activity": "02",
+      "label": {
+        "es": "Identificar qué está cambiando",
+        "en": "Identify what is changing"
+      }
+    },
+    {
+      "activity": "03",
+      "label": {
+        "es": "Diagnosticar esta iniciativa",
+        "en": "Diagnose this initiative"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta lista 9 iniciativas. «Asistente para cotizaciones» está implementada hace 4 meses, pero la adopción es baja: solo 2 de 12 vendedores la usan.",
+    "en": "Grupo Delta lists 9 initiatives. The «Quote assistant» was implemented 4 months ago, but adoption is low: only 2 of 12 salespeople use it."
+  }
+}

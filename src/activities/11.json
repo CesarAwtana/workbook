@@ -1,0 +1,152 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "11",
+  "chapter": 11,
+  "part": 4,
+  "route": "/ej/11",
+  "annex": "G",
+  "title": {
+    "es": "Dibuja la transición de un rol",
+    "en": "Map a role's transition"
+  },
+  "recordName": {
+    "es": "Transición de rol",
+    "en": "Role transition"
+  },
+  "context": {
+    "es": "La IA cambia tareas, no solo puestos: decide qué se automatiza, qué se asiste y qué sigue siendo humano.",
+    "en": "AI changes tasks, not just jobs: decide what's automated, assisted or stays human."
+  },
+  "intro": {
+    "es": "Registras las tareas de un rol hoy, cómo cambian con la solución y qué capacidades nuevas necesita la persona.",
+    "en": "You record a role's tasks today, how they change with the solution and what new skills the person needs."
+  },
+  "fields": [
+    {
+      "id": "role",
+      "type": "short_text",
+      "label": {
+        "es": "Rol",
+        "en": "Role"
+      },
+      "required": true
+    },
+    {
+      "id": "tasks",
+      "type": "table",
+      "label": {
+        "es": "Tareas",
+        "en": "Tasks"
+      },
+      "required": true,
+      "columns": [
+        {
+          "id": "task",
+          "type": "short_text",
+          "label": {
+            "es": "Tarea",
+            "en": "Task"
+          }
+        },
+        {
+          "id": "after",
+          "type": "single_choice",
+          "label": {
+            "es": "Después",
+            "en": "After"
+          },
+          "options": [
+            {
+              "value": "automated",
+              "label": {
+                "es": "Se automatiza",
+                "en": "Automated"
+              }
+            },
+            {
+              "value": "assisted",
+              "label": {
+                "es": "Se asiste",
+                "en": "Assisted"
+              }
+            },
+            {
+              "value": "human",
+              "label": {
+                "es": "Sigue humana",
+                "en": "Stays human"
+              }
+            }
+          ]
+        },
+        {
+          "id": "time_share",
+          "type": "short_text",
+          "label": {
+            "es": "% del tiempo hoy",
+            "en": "% of time today"
+          }
+        }
+      ]
+    },
+    {
+      "id": "new_skills",
+      "type": "long_text",
+      "label": {
+        "es": "Capacidades nuevas",
+        "en": "New skills"
+      },
+      "required": true
+    },
+    {
+      "id": "person",
+      "type": "person",
+      "label": {
+        "es": "Persona en el rol",
+        "en": "Person in the role"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "plan",
+        "label": {
+          "es": "Diseñar el plan de transición",
+          "en": "Design the transition plan"
+        }
+      },
+      {
+        "value": "review_with_person",
+        "label": {
+          "es": "Revisarlo con la persona",
+          "en": "Review with the person"
+        }
+      },
+      {
+        "value": "pause",
+        "label": {
+          "es": "Pausar",
+          "en": "Pause"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "07",
+    "10"
+  ],
+  "nextSteps": [
+    {
+      "activity": "13",
+      "label": {
+        "es": "Plan de transición de 90 días",
+        "en": "90-day transition plan"
+      }
+    }
+  ],
+  "example": {
+    "es": "En Grupo Delta, el analista de cotizaciones deja de armar precios (se automatiza) y pasa a revisar excepciones y negociar.",
+    "en": "At Grupo Delta, the quote analyst stops building prices (automated) and moves to reviewing exceptions and negotiating."
+  }
+}

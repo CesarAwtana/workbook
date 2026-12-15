@@ -1,0 +1,140 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "03",
+  "chapter": 3,
+  "part": 1,
+  "route": "/ej/03",
+  "title": {
+    "es": "Diagnostica una iniciativa antes de comenzar",
+    "en": "Diagnose an initiative before starting"
+  },
+  "recordName": {
+    "es": "Diagnóstico",
+    "en": "Diagnosis"
+  },
+  "context": {
+    "es": "Muchas iniciativas fallan antes de empezar porque nadie definió el problema.",
+    "en": "Many initiatives fail before they start because nobody defined the problem."
+  },
+  "intro": {
+    "es": "Registras si la iniciativa ataca un problema real del negocio y si están las condiciones para avanzar.",
+    "en": "You record whether the initiative addresses a real business problem and whether the conditions to move forward exist."
+  },
+  "fields": [
+    {
+      "id": "problem",
+      "type": "long_text",
+      "label": {
+        "es": "Problema del negocio",
+        "en": "Business problem"
+      },
+      "help": {
+        "es": "Si tu respuesta menciona una herramienta, todavía no es un problema del negocio.",
+        "en": "If your answer names a tool, it is not yet a business problem."
+      },
+      "required": true
+    },
+    {
+      "id": "who",
+      "type": "short_text",
+      "label": {
+        "es": "Quién tiene el problema",
+        "en": "Who has the problem"
+      },
+      "required": true
+    },
+    {
+      "id": "cost",
+      "type": "long_text",
+      "label": {
+        "es": "Cuánto cuesta hoy y cómo lo sabes",
+        "en": "What it costs today and how you know"
+      },
+      "required": true
+    },
+    {
+      "id": "data",
+      "type": "amb",
+      "label": {
+        "es": "Disponibilidad de datos",
+        "en": "Data availability"
+      },
+      "required": true
+    },
+    {
+      "id": "process_clarity",
+      "type": "amb",
+      "label": {
+        "es": "Claridad del proceso",
+        "en": "Process clarity"
+      },
+      "required": true
+    },
+    {
+      "id": "sponsor_commitment",
+      "type": "amb",
+      "label": {
+        "es": "Compromiso del responsable",
+        "en": "Sponsor commitment"
+      },
+      "required": true
+    },
+    {
+      "id": "sponsor",
+      "type": "person",
+      "label": {
+        "es": "Responsable de negocio",
+        "en": "Business sponsor"
+      }
+    },
+    {
+      "id": "risks",
+      "type": "long_text",
+      "label": {
+        "es": "Riesgos principales",
+        "en": "Main risks"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "advance",
+        "label": {
+          "es": "Avanzar a definir el destino",
+          "en": "Move on to define the destination"
+        }
+      },
+      {
+        "value": "reframe",
+        "label": {
+          "es": "Reformular el problema",
+          "en": "Reframe the problem"
+        }
+      },
+      {
+        "value": "drop",
+        "label": {
+          "es": "Descartar",
+          "en": "Drop"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "01"
+  ],
+  "nextSteps": [
+    {
+      "activity": "04",
+      "label": {
+        "es": "Definir el destino",
+        "en": "Define the destination"
+      }
+    }
+  ],
+  "example": {
+    "es": "Problema de Grupo Delta: «Una cotización tarda 3 días y perdemos 1 de cada 4 oportunidades por demora». No dice «queremos un chatbot».",
+    "en": "Grupo Delta's problem: «A quote takes 3 days and we lose 1 in 4 deals to delays». It doesn't say «we want a chatbot»."
+  }
+}

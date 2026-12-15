@@ -1,0 +1,155 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "04",
+  "chapter": 4,
+  "part": 2,
+  "route": "/ej/04",
+  "annex": "A",
+  "title": {
+    "es": "Define el destino en una página",
+    "en": "Define the destination on one page"
+  },
+  "recordName": {
+    "es": "Decisión ejecutiva",
+    "en": "Executive decision"
+  },
+  "context": {
+    "es": "Si el destino no cabe en una página, todavía no está claro.",
+    "en": "If the destination doesn't fit on one page, it isn't clear yet."
+  },
+  "intro": {
+    "es": "Registras en una página qué problema resuelves, cómo se verá el éxito, con qué indicador lo medirás y qué no harás.",
+    "en": "You record on one page the problem you solve, what success looks like, the indicator you'll use and what you won't do."
+  },
+  "fields": [
+    {
+      "id": "problem",
+      "type": "long_text",
+      "label": {
+        "es": "Problema del negocio",
+        "en": "Business problem"
+      },
+      "help": {
+        "es": "Sin nombres de herramientas.",
+        "en": "No tool names."
+      },
+      "required": true
+    },
+    {
+      "id": "destination",
+      "type": "long_text",
+      "label": {
+        "es": "Cómo se ve el éxito",
+        "en": "What success looks like"
+      },
+      "required": true
+    },
+    {
+      "id": "indicator",
+      "type": "short_text",
+      "label": {
+        "es": "Indicador principal",
+        "en": "Main indicator"
+      },
+      "help": {
+        "es": "Debe ser medible y tener línea base.",
+        "en": "It must be measurable and have a baseline."
+      },
+      "required": true
+    },
+    {
+      "id": "baseline",
+      "type": "number_unit",
+      "label": {
+        "es": "Línea base",
+        "en": "Baseline"
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "días, %, horas…",
+        "en": "days, %, hours…"
+      }
+    },
+    {
+      "id": "target",
+      "type": "number_unit",
+      "label": {
+        "es": "Meta",
+        "en": "Target"
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "días, %, horas…",
+        "en": "days, %, hours…"
+      }
+    },
+    {
+      "id": "deadline",
+      "type": "date",
+      "label": {
+        "es": "Fecha límite",
+        "en": "Deadline"
+      },
+      "required": true
+    },
+    {
+      "id": "sponsor",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      },
+      "required": true
+    },
+    {
+      "id": "out_of_scope",
+      "type": "long_text",
+      "label": {
+        "es": "Qué no haremos",
+        "en": "What we won't do"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "approve",
+        "label": {
+          "es": "Aprobar",
+          "en": "Approve"
+        }
+      },
+      {
+        "value": "adjust",
+        "label": {
+          "es": "Ajustar",
+          "en": "Adjust"
+        }
+      },
+      {
+        "value": "reject",
+        "label": {
+          "es": "No aprobar",
+          "en": "Don't approve"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "01",
+    "03"
+  ],
+  "nextSteps": [
+    {
+      "activity": "05",
+      "label": {
+        "es": "Dibujar el proceso real",
+        "en": "Map the real process"
+      }
+    }
+  ],
+  "example": {
+    "es": "Destino de Grupo Delta: cotizar en menos de 4 horas (hoy 3 días) antes del 30 de junio, sin cambiar el ERP.",
+    "en": "Grupo Delta's destination: quote in under 4 hours (3 days today) by June 30, without changing the ERP."
+  }
+}

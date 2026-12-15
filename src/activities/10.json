@@ -1,0 +1,144 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "10",
+  "chapter": 10,
+  "part": 3,
+  "route": "/ej/10",
+  "annex": "F",
+  "title": {
+    "es": "Escribe la autorización de tu próximo paso",
+    "en": "Write the authorization for your next step"
+  },
+  "recordName": {
+    "es": "Autorización",
+    "en": "Authorization"
+  },
+  "context": {
+    "es": "Pasar a producción es una decisión explícita, con límites y supervisión.",
+    "en": "Going to production is an explicit decision, with limits and oversight."
+  },
+  "intro": {
+    "es": "Registras qué se autoriza, con qué alcance, qué puede hacer la IA por sí sola y quién la supervisa.",
+    "en": "You record what is authorized, with what scope, what the AI may do on its own and who oversees it."
+  },
+  "fields": [
+    {
+      "id": "authorized",
+      "type": "long_text",
+      "label": {
+        "es": "Qué se autoriza",
+        "en": "What is authorized"
+      },
+      "required": true
+    },
+    {
+      "id": "scope",
+      "type": "long_text",
+      "label": {
+        "es": "Alcance y límites",
+        "en": "Scope and limits"
+      },
+      "required": true
+    },
+    {
+      "id": "write_actions",
+      "type": "long_text",
+      "label": {
+        "es": "Acciones con permiso de escritura",
+        "en": "Actions with write permissions"
+      },
+      "help": {
+        "es": "Por ejemplo: enviar correos, modificar registros, aprobar pagos.",
+        "en": "For example: sending emails, changing records, approving payments."
+      }
+    },
+    {
+      "id": "oversight",
+      "type": "long_text",
+      "label": {
+        "es": "Supervisión humana",
+        "en": "Human oversight"
+      },
+      "help": {
+        "es": "Toda acción con permiso de escritura necesita una persona que la supervise.",
+        "en": "Every action with write permissions needs a person overseeing it."
+      },
+      "required": true
+    },
+    {
+      "id": "owner",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      },
+      "required": true
+    },
+    {
+      "id": "review_date",
+      "type": "date",
+      "label": {
+        "es": "Fecha de revisión",
+        "en": "Review date"
+      },
+      "required": true
+    },
+    {
+      "id": "revoke_if",
+      "type": "long_text",
+      "label": {
+        "es": "Se revoca si…",
+        "en": "It's revoked if…"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "authorize",
+        "label": {
+          "es": "Autorizar",
+          "en": "Authorize"
+        }
+      },
+      {
+        "value": "authorize_conditions",
+        "label": {
+          "es": "Autorizar con condiciones",
+          "en": "Authorize with conditions"
+        }
+      },
+      {
+        "value": "not_authorize",
+        "label": {
+          "es": "No autorizar",
+          "en": "Don't authorize"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "07",
+    "09"
+  ],
+  "nextSteps": [
+    {
+      "activity": "11",
+      "label": {
+        "es": "Dibujar la transición de un rol",
+        "en": "Map a role transition"
+      }
+    },
+    {
+      "activity": "14",
+      "label": {
+        "es": "Programar revisión",
+        "en": "Schedule a review"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta autoriza pre-cotizaciones automáticas hasta USD 5.000; arriba de eso las revisa una persona.",
+    "en": "Grupo Delta authorizes automatic pre-quotes up to USD 5,000; above that, a person reviews them."
+  }
+}

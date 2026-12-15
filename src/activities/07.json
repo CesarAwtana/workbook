@@ -1,0 +1,175 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "07",
+  "chapter": 7,
+  "part": 3,
+  "route": "/ej/07",
+  "annex": "D",
+  "title": {
+    "es": "Diseña tu primer experimento",
+    "en": "Design your first experiment"
+  },
+  "recordName": {
+    "es": "Experimento",
+    "en": "Experiment"
+  },
+  "context": {
+    "es": "Un experimento solo vale si puede fallar: el umbral se fija antes de empezar.",
+    "en": "An experiment is only worth it if it can fail: the threshold is set before starting."
+  },
+  "intro": {
+    "es": "Registras la hipótesis, cómo la medirás, la línea base y el umbral mínimo de éxito, y quién lo lleva.",
+    "en": "You record the hypothesis, how you'll measure it, the baseline and the minimum success threshold, and who runs it."
+  },
+  "fields": [
+    {
+      "id": "hypothesis",
+      "type": "long_text",
+      "label": {
+        "es": "Hipótesis",
+        "en": "Hypothesis"
+      },
+      "help": {
+        "es": "Si hacemos X, entonces Y mejorará en Z.",
+        "en": "If we do X, then Y will improve by Z."
+      },
+      "required": true
+    },
+    {
+      "id": "scope",
+      "type": "long_text",
+      "label": {
+        "es": "Alcance: qué entra y qué no",
+        "en": "Scope: what's in and what's out"
+      },
+      "required": true
+    },
+    {
+      "id": "metric",
+      "type": "short_text",
+      "label": {
+        "es": "Indicador",
+        "en": "Indicator"
+      },
+      "required": true
+    },
+    {
+      "id": "baseline",
+      "type": "number_unit",
+      "label": {
+        "es": "Línea base",
+        "en": "Baseline"
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "días, %, horas…",
+        "en": "days, %, hours…"
+      },
+      "lockedAfterStart": true
+    },
+    {
+      "id": "threshold",
+      "type": "number_unit",
+      "label": {
+        "es": "Umbral mínimo de éxito",
+        "en": "Minimum success threshold"
+      },
+      "help": {
+        "es": "Por debajo de este valor, el experimento no funcionó.",
+        "en": "Below this value, the experiment didn't work."
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "días, %, horas…",
+        "en": "days, %, hours…"
+      },
+      "lockedAfterStart": true
+    },
+    {
+      "id": "duration",
+      "type": "number_unit",
+      "label": {
+        "es": "Duración",
+        "en": "Duration"
+      },
+      "required": true,
+      "unitPlaceholder": {
+        "es": "semanas",
+        "en": "weeks"
+      }
+    },
+    {
+      "id": "owner",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      },
+      "required": true
+    },
+    {
+      "id": "participants",
+      "type": "long_text",
+      "label": {
+        "es": "Quiénes participan",
+        "en": "Who participates"
+      }
+    },
+    {
+      "id": "risks",
+      "type": "long_text",
+      "label": {
+        "es": "Riesgos y controles",
+        "en": "Risks and controls"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "launch",
+        "label": {
+          "es": "Lanzar el experimento",
+          "en": "Launch the experiment"
+        }
+      },
+      {
+        "value": "redesign",
+        "label": {
+          "es": "Rediseñar",
+          "en": "Redesign"
+        }
+      },
+      {
+        "value": "no_launch",
+        "label": {
+          "es": "No lanzar",
+          "en": "Don't launch"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "06"
+  ],
+  "nextSteps": [
+    {
+      "activity": "08",
+      "label": {
+        "es": "Revisar si la solución está completa",
+        "en": "Check if the solution is complete"
+      }
+    },
+    {
+      "activity": "09",
+      "label": {
+        "es": "Evaluar la evidencia",
+        "en": "Evaluate the evidence"
+      }
+    }
+  ],
+  "example": {
+    "es": "Hipótesis de Grupo Delta: con pre-cotización automática, el tiempo de respuesta baja de 72 a menos de 8 horas en 4 semanas. Umbral mínimo: 24 horas.",
+    "en": "Grupo Delta's hypothesis: with automatic pre-quotes, response time drops from 72 to under 8 hours in 4 weeks. Minimum threshold: 24 hours."
+  }
+}

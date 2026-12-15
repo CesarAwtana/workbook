@@ -1,0 +1,166 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "05",
+  "chapter": 5,
+  "part": 2,
+  "route": "/ej/05",
+  "annex": "B",
+  "title": {
+    "es": "Dibuja el proceso real",
+    "en": "Map the real process"
+  },
+  "recordName": {
+    "es": "Mapa del proceso real",
+    "en": "Real process map"
+  },
+  "context": {
+    "es": "El proceso que importa es el que la gente hace, no el del manual.",
+    "en": "The process that matters is the one people actually follow, not the one in the manual."
+  },
+  "intro": {
+    "es": "Registras paso a paso cómo se hace hoy el trabajo, quién lo hace, cuánto tarda y dónde se traba.",
+    "en": "You record step by step how the work is done today, who does it, how long it takes and where it gets stuck."
+  },
+  "fields": [
+    {
+      "id": "process",
+      "type": "short_text",
+      "label": {
+        "es": "Proceso",
+        "en": "Process"
+      },
+      "required": true
+    },
+    {
+      "id": "trigger",
+      "type": "short_text",
+      "label": {
+        "es": "Qué lo inicia",
+        "en": "What triggers it"
+      },
+      "required": true
+    },
+    {
+      "id": "steps",
+      "type": "table",
+      "label": {
+        "es": "Pasos reales",
+        "en": "Actual steps"
+      },
+      "required": true,
+      "columns": [
+        {
+          "id": "step",
+          "type": "short_text",
+          "label": {
+            "es": "Paso",
+            "en": "Step"
+          }
+        },
+        {
+          "id": "who",
+          "type": "short_text",
+          "label": {
+            "es": "Quién",
+            "en": "Who"
+          }
+        },
+        {
+          "id": "tool",
+          "type": "short_text",
+          "label": {
+            "es": "Herramienta",
+            "en": "Tool"
+          }
+        },
+        {
+          "id": "time",
+          "type": "short_text",
+          "label": {
+            "es": "Tiempo",
+            "en": "Time"
+          }
+        },
+        {
+          "id": "problem",
+          "type": "short_text",
+          "label": {
+            "es": "Problema",
+            "en": "Problem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "type": "number_unit",
+      "label": {
+        "es": "Volumen",
+        "en": "Volume"
+      },
+      "unitPlaceholder": {
+        "es": "por semana, por mes…",
+        "en": "per week, per month…"
+      }
+    },
+    {
+      "id": "differences",
+      "type": "long_text",
+      "label": {
+        "es": "Diferencias con el proceso documentado",
+        "en": "Differences from the documented process"
+      }
+    },
+    {
+      "id": "bottleneck",
+      "type": "long_text",
+      "label": {
+        "es": "Dónde se traba",
+        "en": "Where it gets stuck"
+      },
+      "required": true
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "prioritize",
+        "label": {
+          "es": "Llevar a la cartera de oportunidades",
+          "en": "Take it to the opportunity portfolio"
+        }
+      },
+      {
+        "value": "map_other",
+        "label": {
+          "es": "Dibujar otro proceso",
+          "en": "Map another process"
+        }
+      },
+      {
+        "value": "pause",
+        "label": {
+          "es": "Pausar",
+          "en": "Pause"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "01",
+    "04"
+  ],
+  "nextSteps": [
+    {
+      "activity": "06",
+      "label": {
+        "es": "Priorizar la cartera",
+        "en": "Prioritize the portfolio"
+      }
+    }
+  ],
+  "example": {
+    "es": "En Grupo Delta, la cotización pasa por 4 personas y espera 2 días en el correo del jefe de ventas.",
+    "en": "At Grupo Delta, a quote goes through 4 people and waits 2 days in the sales manager's inbox."
+  }
+}

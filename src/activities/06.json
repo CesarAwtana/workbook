@@ -1,0 +1,137 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "06",
+  "chapter": 6,
+  "part": 2,
+  "route": "/ej/06",
+  "annex": "C",
+  "title": {
+    "es": "Prioriza tu cartera de oportunidades",
+    "en": "Prioritize your opportunity portfolio"
+  },
+  "recordName": {
+    "es": "Cartera de oportunidades",
+    "en": "Opportunity portfolio"
+  },
+  "context": {
+    "es": "No todo lo posible es prioritario: elige una oportunidad para probar primero.",
+    "en": "Not everything possible is a priority: pick one opportunity to test first."
+  },
+  "intro": {
+    "es": "Registras las oportunidades, las comparas por valor, factibilidad y riesgo, y eliges una.",
+    "en": "You record the opportunities, compare them by value, feasibility and risk, and choose one."
+  },
+  "fields": [
+    {
+      "id": "opportunities",
+      "type": "table",
+      "label": {
+        "es": "Oportunidades",
+        "en": "Opportunities"
+      },
+      "required": true,
+      "columns": [
+        {
+          "id": "name",
+          "type": "short_text",
+          "label": {
+            "es": "Oportunidad",
+            "en": "Opportunity"
+          }
+        },
+        {
+          "id": "value",
+          "type": "amb",
+          "label": {
+            "es": "Valor",
+            "en": "Value"
+          }
+        },
+        {
+          "id": "feasibility",
+          "type": "amb",
+          "label": {
+            "es": "Factibilidad",
+            "en": "Feasibility"
+          }
+        },
+        {
+          "id": "risk",
+          "type": "amb",
+          "label": {
+            "es": "Riesgo",
+            "en": "Risk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "selected",
+      "type": "short_text",
+      "label": {
+        "es": "Oportunidad seleccionada",
+        "en": "Selected opportunity"
+      },
+      "required": true
+    },
+    {
+      "id": "why",
+      "type": "long_text",
+      "label": {
+        "es": "Por qué esta y no otra",
+        "en": "Why this one and not another"
+      },
+      "required": true
+    },
+    {
+      "id": "owner",
+      "type": "person",
+      "label": {
+        "es": "Responsable",
+        "en": "Owner"
+      }
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "select",
+        "label": {
+          "es": "Seleccionar y diseñar experimento",
+          "en": "Select and design an experiment"
+        }
+      },
+      {
+        "value": "more_info",
+        "label": {
+          "es": "Reunir más información",
+          "en": "Gather more information"
+        }
+      },
+      {
+        "value": "none_ready",
+        "label": {
+          "es": "Ninguna está lista",
+          "en": "None is ready"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "01",
+    "05"
+  ],
+  "nextSteps": [
+    {
+      "activity": "07",
+      "label": {
+        "es": "Diseñar experimento",
+        "en": "Design experiment"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta elige «pre-cotización automática para pedidos estándar»: valor alto, factibilidad alta, riesgo bajo.",
+    "en": "Grupo Delta picks «automatic pre-quote for standard orders»: high value, high feasibility, low risk."
+  }
+}

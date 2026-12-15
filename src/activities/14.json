@@ -1,0 +1,162 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "14",
+  "chapter": 14,
+  "part": 4,
+  "route": "/ej/14",
+  "annex": "H",
+  "title": {
+    "es": "Haz tu primera revisión de dirección",
+    "en": "Run your first leadership review"
+  },
+  "recordName": {
+    "es": "Revisión de dirección",
+    "en": "Leadership review"
+  },
+  "context": {
+    "es": "Las decisiones se revisan en el tiempo: a 30 días, cada mes y cada trimestre.",
+    "en": "Decisions are reviewed over time: at 30 days, monthly and quarterly."
+  },
+  "intro": {
+    "es": "Registras el tipo de revisión, el estado de la cartera y cada decisión con su responsable y su próxima fecha.",
+    "en": "You record the review type, the portfolio status and each decision with its owner and next date."
+  },
+  "fields": [
+    {
+      "id": "review_type",
+      "type": "single_choice",
+      "label": {
+        "es": "Tipo de revisión",
+        "en": "Review type"
+      },
+      "required": true,
+      "options": [
+        {
+          "value": "30d",
+          "label": {
+            "es": "A 30 días (una solución)",
+            "en": "30-day (one solution)"
+          }
+        },
+        {
+          "value": "monthly",
+          "label": {
+            "es": "Mensual (cartera)",
+            "en": "Monthly (portfolio)"
+          }
+        },
+        {
+          "value": "quarterly",
+          "label": {
+            "es": "Trimestral (estrategia)",
+            "en": "Quarterly (strategy)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review_date",
+      "type": "date",
+      "label": {
+        "es": "Fecha de la revisión",
+        "en": "Review date"
+      },
+      "required": true
+    },
+    {
+      "id": "portfolio",
+      "type": "long_text",
+      "label": {
+        "es": "Estado de la cartera",
+        "en": "Portfolio status"
+      },
+      "help": {
+        "es": "En la revisión mensual se carga la lista de iniciativas y experimentos.",
+        "en": "In the monthly review, the list of initiatives and experiments is loaded."
+      }
+    },
+    {
+      "id": "decisions",
+      "type": "table",
+      "label": {
+        "es": "Decisiones",
+        "en": "Decisions"
+      },
+      "required": true,
+      "columns": [
+        {
+          "id": "decision",
+          "type": "short_text",
+          "label": {
+            "es": "Decisión",
+            "en": "Decision"
+          }
+        },
+        {
+          "id": "owner",
+          "type": "person",
+          "label": {
+            "es": "Responsable",
+            "en": "Owner"
+          }
+        },
+        {
+          "id": "next_review",
+          "type": "date",
+          "label": {
+            "es": "Próxima revisión",
+            "en": "Next review"
+          }
+        }
+      ]
+    },
+    {
+      "id": "next_review",
+      "type": "date",
+      "label": {
+        "es": "Próxima revisión general",
+        "en": "Next overall review"
+      },
+      "required": true
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "continue",
+        "label": {
+          "es": "Continuar el rumbo",
+          "en": "Stay the course"
+        }
+      },
+      {
+        "value": "reallocate",
+        "label": {
+          "es": "Reasignar recursos",
+          "en": "Reallocate resources"
+        }
+      },
+      {
+        "value": "stop",
+        "label": {
+          "es": "Detener iniciativas",
+          "en": "Stop initiatives"
+        }
+      }
+    ]
+  },
+  "parents": [],
+  "nextSteps": [
+    {
+      "activity": "15",
+      "label": {
+        "es": "Pensar la próxima reinvención",
+        "en": "Think about the next reinvention"
+      }
+    }
+  ],
+  "example": {
+    "es": "Revisión mensual de Grupo Delta: 9 iniciativas, 2 experimentos en curso, 1 en producción. Se detiene una iniciativa sin dueño.",
+    "en": "Grupo Delta's monthly review: 9 initiatives, 2 experiments running, 1 in production. An ownerless initiative is stopped."
+  }
+}

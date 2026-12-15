@@ -1,0 +1,171 @@
+{
+  "$comment": "PROVISIONAL: campos redactados a partir del PRD. Revisar contra actividades_workbook_para_revision.md (sección 2) y mapa_ejercicios_workbook.md.",
+  "id": "02",
+  "chapter": 2,
+  "part": 1,
+  "route": "/ej/02",
+  "title": {
+    "es": "Identifica qué está cambiando",
+    "en": "Identify what is changing"
+  },
+  "recordName": {
+    "es": "Mapa de impacto",
+    "en": "Impact map"
+  },
+  "context": {
+    "es": "La IA no cambia solo herramientas: cambia clientes, procesos, roles y competencia.",
+    "en": "AI doesn't only change tools: it changes customers, processes, roles and competition."
+  },
+  "intro": {
+    "es": "Registras los cambios que la IA está provocando alrededor de tu empresa y cuánto te afectan.",
+    "en": "You record the changes AI is causing around your company and how much they affect you."
+  },
+  "fields": [
+    {
+      "id": "changes",
+      "type": "table",
+      "label": {
+        "es": "Cambios que observas",
+        "en": "Changes you observe"
+      },
+      "required": true,
+      "columns": [
+        {
+          "id": "change",
+          "type": "short_text",
+          "label": {
+            "es": "Qué cambia",
+            "en": "What changes"
+          }
+        },
+        {
+          "id": "where",
+          "type": "single_choice",
+          "label": {
+            "es": "Dónde",
+            "en": "Where"
+          },
+          "options": [
+            {
+              "value": "customers",
+              "label": {
+                "es": "Clientes",
+                "en": "Customers"
+              }
+            },
+            {
+              "value": "processes",
+              "label": {
+                "es": "Procesos",
+                "en": "Processes"
+              }
+            },
+            {
+              "value": "roles",
+              "label": {
+                "es": "Roles",
+                "en": "Roles"
+              }
+            },
+            {
+              "value": "competition",
+              "label": {
+                "es": "Competencia",
+                "en": "Competition"
+              }
+            }
+          ]
+        },
+        {
+          "id": "impact",
+          "type": "amb",
+          "label": {
+            "es": "Impacto",
+            "en": "Impact"
+          }
+        },
+        {
+          "id": "horizon",
+          "type": "single_choice",
+          "label": {
+            "es": "Horizonte",
+            "en": "Horizon"
+          },
+          "options": [
+            {
+              "value": "now",
+              "label": {
+                "es": "Ya ocurre",
+                "en": "Already happening"
+              }
+            },
+            {
+              "value": "year",
+              "label": {
+                "es": "Este año",
+                "en": "This year"
+              }
+            },
+            {
+              "value": "later",
+              "label": {
+                "es": "Más adelante",
+                "en": "Later"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implication",
+      "type": "long_text",
+      "label": {
+        "es": "Qué significa para tu empresa",
+        "en": "What it means for your company"
+      },
+      "required": true
+    }
+  ],
+  "decision": {
+    "options": [
+      {
+        "value": "act",
+        "label": {
+          "es": "Actuar ahora",
+          "en": "Act now"
+        }
+      },
+      {
+        "value": "monitor",
+        "label": {
+          "es": "Monitorear",
+          "en": "Monitor"
+        }
+      },
+      {
+        "value": "not_now",
+        "label": {
+          "es": "No priorizar por ahora",
+          "en": "Don't prioritize for now"
+        }
+      }
+    ]
+  },
+  "parents": [
+    "01"
+  ],
+  "nextSteps": [
+    {
+      "activity": "03",
+      "label": {
+        "es": "Diagnosticar una iniciativa",
+        "en": "Diagnose an initiative"
+      }
+    }
+  ],
+  "example": {
+    "es": "Grupo Delta nota que sus clientes ya piden cotizaciones en minutos, no en días. Impacto alto, ya ocurre.",
+    "en": "Grupo Delta notices customers now expect quotes in minutes, not days. High impact, already happening."
+  }
+}
